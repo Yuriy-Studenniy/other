@@ -1,0 +1,145 @@
+{
+  "schema_version": "openmind_openalex_tei_pilot_v1",
+  "status": "completed",
+  "created_utc": "2026-12-24T16:10:05Z",
+  "query_base": "language:ru,has_content.grobid_xml:true,best_oa_location.license:cc-by,to_publication_date:2026-12-24",
+  "sample_method": "OpenAlex random sample per primary domain, with reproducible seed",
+  "seed": 20261224,
+  "sample_per_domain": 10,
+  "domain_population": {
+    "2": 211456,
+    "3": 79466,
+    "4": 49669,
+    "1": 20684
+  },
+  "domain_population_total": 361275,
+  "domain_results": {
+    "1": {
+      "domain": "Life Sciences",
+      "population_count_after_date_cutoff": 20684,
+      "metadata_cohort_count": 10,
+      "requested_sample": 10,
+      "returned_sample": 10,
+      "accepted_for_pilot_review": 0,
+      "rejections": {
+        "download_error": 10
+      },
+      "accepted_bpe_total": 0,
+      "sample_bpe_values_including_rejects_as_zero": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_bpe_per_random_record": 0,
+      "median_bpe_per_random_record": 0.0
+    },
+    "2": {
+      "domain": "Social Sciences",
+      "population_count_after_date_cutoff": 211456,
+      "metadata_cohort_count": 10,
+      "requested_sample": 10,
+      "returned_sample": 10,
+      "accepted_for_pilot_review": 0,
+      "rejections": {
+        "download_error": 10
+      },
+      "accepted_bpe_total": 0,
+      "sample_bpe_values_including_rejects_as_zero": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_bpe_per_random_record": 0,
+      "median_bpe_per_random_record": 0.0
+    },
+    "3": {
+      "domain": "Physical Sciences",
+      "population_count_after_date_cutoff": 79466,
+      "metadata_cohort_count": 10,
+      "requested_sample": 10,
+      "returned_sample": 10,
+      "accepted_for_pilot_review": 0,
+      "rejections": {
+        "download_error": 10
+      },
+      "accepted_bpe_total": 0,
+      "sample_bpe_values_including_rejects_as_zero": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_bpe_per_random_record": 0,
+      "median_bpe_per_random_record": 0.0
+    },
+    "4": {
+      "domain": "Health Sciences",
+      "population_count_after_date_cutoff": 49669,
+      "metadata_cohort_count": 10,
+      "requested_sample": 10,
+      "returned_sample": 10,
+      "accepted_for_pilot_review": 0,
+      "rejections": {
+        "download_error": 10
+      },
+      "accepted_bpe_total": 0,
+      "sample_bpe_values_including_rejects_as_zero": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "mean_bpe_per_random_record": 0,
+      "median_bpe_per_random_record": 0.0
+    }
+  },
+  "documents_returned": 40,
+  "documents_downloaded_and_parsed": 0,
+  "documents_accepted_for_pilot_review": 0,
+  "documents_rejected_or_failed": 40,
+  "accepted_bpe_total": 0,
+  "accepted_bpe_mean": 0.0,
+  "accepted_bpe_median": 0.0,
+  "accepted_bpe_p90": 0,
+  "rough_weighted_pool_projection_bpe": 0,
+  "rough_projection_warning": "Low-confidence feasibility indicator from only a small per-domain sample. Not a volume guarantee, not deduplicated against FineWiki or other corpus layers, and not a training approval.",
+  "target_replacement_bpe": 470000000,
+  "tokenizer_path": "artifacts\\language_foundation_v0_1\\tokenizer.json",
+  "tokenizer_sha256": "ac53bc5ca9b4190bd67a1b6ef1e255c9b6f2a512426ca04db9076ffbfdb14b57",
+  "xml_max_bytes": 20971520,
+  "text_preview_characters": 2200,
+  "fulltext_pilot": true,
+  "training_segments_created": false,
+  "training_approved": false,
+  "rights_gate": "pending_source_copy_and_record_level_license_verification",
+  "text_source_note": "TEI was retrieved from OpenAlex content_urls.grobid_xml after filtering the work by best_oa_location.license=cc-by. The exact underlying source copy must still be matched to the licensed location before any train approval.",
+  "errors": {},
+  "elapsed_seconds": 18.92,
+  "next_step": "manually inspect review_samples.jsonl and the rights/source metadata; only then decide whether a larger ru-v1 BPE feasibility pass is justified"
+}
