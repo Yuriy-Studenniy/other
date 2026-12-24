@@ -1,0 +1,35 @@
+{
+  "schema_version": "openmind_cultura_ru_edu_bpe_pilot_v1",
+  "status": "target_reached",
+  "created_utc": "2026-12-24T16:43:22Z",
+  "dataset_id": "deepvk/cultura_ru_edu",
+  "dataset_split": "train",
+  "dataset_revision": "55788b7e4a9b1f64c95e4bdd040b6ea93aa4e403",
+  "streaming": true,
+  "local_full_parquet_download": false,
+  "sample_seed": 20261224,
+  "target_text_bpe_ru_v1": 1000000,
+  "actual_text_bpe_ru_v1": 1000000,
+  "count_is_exact_ru_v1_token_ids": true,
+  "tokenizer_path": "artifacts\\language_foundation_v0_1\\tokenizer.json",
+  "tokenizer_sha256": "ac53bc5ca9b4190bd67a1b6ef1e255c9b6f2a512426ca04db9076ffbfdb14b57",
+  "counters": {
+    "rows_seen": 243,
+    "empty_or_non_text": 0,
+    "quality_rejected": 0,
+    "duplicates_within_pilot": 0,
+    "documents_written": 243,
+    "text_bytes_written": 3390884
+  },
+  "random_examples_requested": 10,
+  "random_examples_written": 10,
+  "outputs": {
+    "token_stream_uint16": "D:\\Destroyer of the world\\artifacts\\corpus_v2_cultura_ru_edu_pilot_1m_v1\\sample_tokens.uint16",
+    "sample_documents": "D:\\Destroyer of the world\\artifacts\\corpus_v2_cultura_ru_edu_pilot_1m_v1\\sample_documents.jsonl.gz",
+    "random_examples": "D:\\Destroyer of the world\\artifacts\\corpus_v2_cultura_ru_edu_pilot_1m_v1\\random_examples.jsonl"
+  },
+  "training_segments_created": false,
+  "training_approved": false,
+  "rights_status": "sample_only; dataset-card license does not establish rights for every underlying source document; record-level provenance review remains required",
+  "elapsed_seconds": 217.64
+}
