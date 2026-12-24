@@ -1,0 +1,3407 @@
+{
+  "schema_version": "openmind_semantic_source_metadata_census_v1",
+  "status": "completed",
+  "created_utc": "2026-12-24T15:17:26Z",
+  "sneg": {
+    "dataset": "d0rj/SNeG-data-1.0",
+    "subset": "filtered",
+    "revision": "b3e68eb2dfeec2fb26adb2d849991594cf34d569",
+    "status": "metadata_scan_completed",
+    "shard_count": 46,
+    "shards": [
+      "data/filtered/train-00000.parquet",
+      "data/filtered/train-00001.parquet",
+      "data/filtered/train-00002.parquet",
+      "data/filtered/train-00003.parquet",
+      "data/filtered/train-00004.parquet",
+      "data/filtered/train-00005.parquet",
+      "data/filtered/train-00006.parquet",
+      "data/filtered/train-00007.parquet",
+      "data/filtered/train-00008.parquet",
+      "data/filtered/train-00009.parquet",
+      "data/filtered/train-00010.parquet",
+      "data/filtered/train-00011.parquet",
+      "data/filtered/train-00012.parquet",
+      "data/filtered/train-00013.parquet",
+      "data/filtered/train-00014.parquet",
+      "data/filtered/train-00015.parquet",
+      "data/filtered/train-00016.parquet",
+      "data/filtered/train-00017.parquet",
+      "data/filtered/train-00018.parquet",
+      "data/filtered/train-00019.parquet",
+      "data/filtered/train-00020.parquet",
+      "data/filtered/train-00021.parquet",
+      "data/filtered/train-00022.parquet",
+      "data/filtered/train-00023.parquet",
+      "data/filtered/train-00024.parquet",
+      "data/filtered/train-00025.parquet",
+      "data/filtered/train-00026.parquet",
+      "data/filtered/train-00027.parquet",
+      "data/filtered/train-00028.parquet",
+      "data/filtered/train-00029.parquet",
+      "data/filtered/train-00030.parquet",
+      "data/filtered/train-00031.parquet",
+      "data/filtered/train-00032.parquet",
+      "data/filtered/train-00033.parquet",
+      "data/filtered/train-00034.parquet",
+      "data/filtered/train-00035.parquet",
+      "data/filtered/train-00036.parquet",
+      "data/filtered/train-00037.parquet",
+      "data/filtered/train-00038.parquet",
+      "data/filtered/train-00039.parquet",
+      "data/filtered/train-00040.parquet",
+      "data/filtered/train-00041.parquet",
+      "data/filtered/train-00042.parquet",
+      "data/filtered/train-00043.parquet",
+      "data/filtered/train-00044.parquet",
+      "data/filtered/train-00045.parquet"
+    ],
+    "rows_scanned": 2985422,
+    "russian_originals": {
+      "rows": 17299,
+      "gemma4_n_tokens_auxiliary": 789172812
+    },
+    "strict_russian_originals": {
+      "rows": 17050,
+      "gemma4_n_tokens_auxiliary": 776035832
+    },
+    "distributions": {
+      "source_language_all": {
+        "tat": 599197,
+        "bak": 491794,
+        "kir": 353217,
+        "uzb": 352852,
+        "kaz": 346029,
+        "bel": 234752,
+        "mns": 203731,
+        "sah": 94522,
+        "chv": 50393,
+        "che": 41209,
+        "udm": 25160,
+        "kbd": 21466,
+        "lez": 19191,
+        "mul": 17907,
+        "rus": 17299,
+        "tyv": 15330,
+        "kca": 13135,
+        "mhr": 12954,
+        "krc": 12755,
+        "kpv": 11984,
+        "kjh": 11351,
+        "bxr": 9265,
+        "myv": 7679,
+        "alt": 5623,
+        "olo": 5257,
+        "krl": 5120,
+        "vep": 3790,
+        "xal": 997,
+        "lud": 615,
+        "mdf": 354,
+        "kum": 254,
+        "mrj": 204,
+        "nog": 13,
+        "koi": 11,
+        "atv": 8,
+        "und": 4
+      },
+      "actual_language_all": {
+        "tat": 596893,
+        "bak": 393631,
+        "kir": 353203,
+        "uzn": 352326,
+        "kaz": 345860,
+        "bel": 234313,
+        "rus": 232206,
+        "mns": 101878,
+        "sah": 94468,
+        "chv": 44303,
+        "che": 40801,
+        "udm": 25040,
+        "kbd": 21413,
+        "und": 19964,
+        "lez": 17743,
+        "tyv": 15156,
+        "mhr": 12936,
+        "krc": 12747,
+        "kjh": 11253,
+        "kpv": 10895,
+        "bxr": 9224,
+        "kca": 7117,
+        "myv": 7002,
+        "alt": 5496,
+        "eng": 4608,
+        "olo": 3723,
+        "krl": 3566,
+        "vep": 2478,
+        "jam": 2033,
+        "xal": 673,
+        "deu": 560,
+        "lud": 372,
+        "mdf": 325,
+        "kum": 254,
+        "mrj": 200,
+        "pcm": 179,
+        "fra": 77,
+        "spa": 75,
+        "inh": 75,
+        "koi": 48,
+        "tur": 33,
+        "tab": 21,
+        "uig": 17,
+        "agx": 15,
+        "tgk": 15,
+        "nog": 13,
+        "nap": 12,
+        "lat": 10,
+        "crh": 10,
+        "ukr": 9,
+        "oss": 7,
+        "azj": 6,
+        "cnr": 6,
+        "ita": 5,
+        "ron": 5,
+        "fin": 4,
+        "atv": 4,
+        "hwc": 3,
+        "ckm": 3,
+        "goh": 3,
+        "ekk": 3,
+        "por": 3,
+        "srp": 3,
+        "gle": 2,
+        "als": 2,
+        "lfn": 2,
+        "kiu": 2,
+        "cjs": 2,
+        "mkd": 2,
+        "vro": 2,
+        "lit": 2,
+        "nob": 2,
+        "dsb": 2,
+        "nov": 2,
+        "nio": 2,
+        "khk": 2,
+        "ell": 2,
+        "tuk": 2,
+        "lad": 2,
+        "frp": 2,
+        "eve": 1,
+        "roh": 1,
+        "bew": 1,
+        "fon": 1,
+        "mlt": 1,
+        "orv": 1,
+        "kmr": 1,
+        "gmh": 1,
+        "jra": 1,
+        "sme": 1,
+        "cor": 1,
+        "knc": 1,
+        "sin": 1,
+        "hun": 1,
+        "arb": 1,
+        "nds": 1,
+        "hrv": 1,
+        "tsn": 1,
+        "run": 1,
+        "jbo": 1,
+        "ces": 1,
+        "cym": 1,
+        "nld": 1,
+        "oci": 1,
+        "wln": 1,
+        "yor": 1,
+        "fry": 1,
+        "cmr": 1,
+        "fao": 1,
+        "gug": 1,
+        "kat": 1,
+        "ind": 1,
+        "glg": 1,
+        "ina": 1,
+        "kal": 1,
+        "npi": 1,
+        "sms": 1,
+        "mah": 1,
+        "sna": 1,
+        "swe": 1,
+        "sco": 1,
+        "rtm": 1,
+        "bul": 1,
+        "fuv": 1,
+        "cbk": 1,
+        "lim": 1,
+        "tlh": 1,
+        "liv": 1,
+        "ady": 1,
+        "tah": 1,
+        "eus": 1,
+        "tso": 1,
+        "arg": 1,
+        "rue": 1,
+        "slk": 1,
+        "kea": 1,
+        "gla": 1,
+        "tmc": 1,
+        "cat": 1,
+        "rmy": 1,
+        "bjn": 1,
+        "afr": 1,
+        "ava": 1,
+        "ckt": 1
+      },
+      "russian_source_category": {
+        "literature": 15371,
+        "law": 847,
+        "news": 659,
+        "science": 422
+      },
+      "russian_text_role": {
+        "original": 17299
+      },
+      "russian_rights_status": {
+        "not_established": 17299
+      },
+      "russian_license_url": {
+        "(missing)": 17299
+      },
+      "russian_category_role_rights_license": {
+        "literature | original | not_established | (missing)": 15371,
+        "law | original | not_established | (missing)": 847,
+        "news | original | not_established | (missing)": 659,
+        "science | original | not_established | (missing)": 422
+      },
+      "strict_russian_category_role_rights_license": {
+        "literature | original | not_established | (missing)": 15194,
+        "law | original | not_established | (missing)": 841,
+        "news | original | not_established | (missing)": 629,
+        "science | original | not_established | (missing)": 386
+      }
+    },
+    "text_column_read": false,
+    "training_approved": false,
+    "rights_gate": "pending_per_record_rights_and_quality_review",
+    "gemma4_tokens_are_not_ru_v1_bpe": true,
+    "elapsed_seconds": 1405.03
+  },
+  "openalex": {
+    "status": "completed",
+    "queries": {
+      "cc-by": {
+        "license": "cc-by",
+        "filter": "language:ru,has_content.grobid_xml:true,locations.license:cc-by",
+        "count": 424258,
+        "examples": [
+          {
+            "id": "https://openalex.org/W3124068636",
+            "doi": "https://doi.org/10.60797/irj.2026.170.43",
+            "title": "ФАКТОРЫ ПСИХОЛОГИЧЕСКОГО БЛАГОПОЛУЧИЯ ЛЮДЕЙ ПОЖИЛОГО ВОЗРАСТА",
+            "publication_date": "2026-08-17",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W3124068636.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W3124068636.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "pmh:https://cyberleninka.ru/article/n/faktory-psihologicheskogo-blagopoluchiya-lyudey-pozhilogo-vozrasta",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "https://cyberleninka.ru/article/n/faktory-psihologicheskogo-blagopoluchiya-lyudey-pozhilogo-vozrasta",
+              "pdf_url": "https://cyberleninka.ru/article/n/faktory-psihologicheskogo-blagopoluchiya-lyudey-pozhilogo-vozrasta/pdf",
+              "source": {
+                "id": "https://openalex.org/S4306539581",
+                "display_name": "Международный научно-исследовательский журнал",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": null,
+                "host_organization_name": null,
+                "host_organization_lineage": [],
+                "host_organization_lineage_names": [],
+                "type": "journal"
+              },
+              "license": "cc-by",
+              "license_id": "https://openalex.org/licenses/cc-by",
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": null,
+              "raw_type": "text"
+            },
+            "locations": [
+              {
+                "id": "pmh:https://cyberleninka.ru/article/n/faktory-psihologicheskogo-blagopoluchiya-lyudey-pozhilogo-vozrasta",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://cyberleninka.ru/article/n/faktory-psihologicheskogo-blagopoluchiya-lyudey-pozhilogo-vozrasta",
+                "pdf_url": "https://cyberleninka.ru/article/n/faktory-psihologicheskogo-blagopoluchiya-lyudey-pozhilogo-vozrasta/pdf",
+                "source": {
+                  "id": "https://openalex.org/S4306539581",
+                  "display_name": "Международный научно-исследовательский журнал",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "journal"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "text"
+              },
+              {
+                "id": "doi:10.60797/irj.2026.170.43",
+                "doi": "https://doi.org/10.60797/irj.2026.170.43",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.60797/irj.2026.170.43",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S7407050910",
+                  "display_name": "Cifra LLC Journals",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "article-journal"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "green",
+              "oa_url": "https://cyberleninka.ru/article/n/faktory-psihologicheskogo-blagopoluchiya-lyudey-pozhilogo-vozrasta/pdf",
+              "any_repository_has_fulltext": true
+            }
+          },
+          {
+            "id": "https://openalex.org/W2886220148",
+            "doi": "https://doi.org/10.18087/cardio.2475",
+            "title": "Russian Heart Failure Society, Russian Society of Cardiology. Russian Scientific Medical Society of Internal Medicine Guidelines for Heart failure: chronic (CHF) and acute decompensated (ADHF). Diagnosis, prevention and treatment",
+            "publication_date": "2018-01-01",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W2886220148.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W2886220148.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.18087/cardio.2475",
+              "doi": "https://doi.org/10.18087/cardio.2475",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.18087/cardio.2475",
+              "pdf_url": "https://lib.ossn.ru/jour/article/download/243/244",
+              "source": {
+                "id": "https://openalex.org/S147719026",
+                "display_name": "Kardiologiia",
+                "issn_l": "0022-9040",
+                "issn": [
+                  "0022-9040",
+                  "2412-5660"
+                ],
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "jufo-1",
+                  "norway-1",
+                  "poland-20",
+                  "russia-white-list-1"
+                ],
+                "host_organization": null,
+                "host_organization_name": null,
+                "host_organization_lineage": [],
+                "host_organization_lineage_names": [],
+                "type": "journal"
+              },
+              "license": "cc-by",
+              "license_id": "https://openalex.org/licenses/cc-by",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Kardiologiia",
+              "raw_type": "journal-article"
+            },
+            "locations": [
+              {
+                "id": "doi:10.18087/cardio.2475",
+                "doi": "https://doi.org/10.18087/cardio.2475",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.18087/cardio.2475",
+                "pdf_url": "https://lib.ossn.ru/jour/article/download/243/244",
+                "source": {
+                  "id": "https://openalex.org/S147719026",
+                  "display_name": "Kardiologiia",
+                  "issn_l": "0022-9040",
+                  "issn": [
+                    "0022-9040",
+                    "2412-5660"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "jufo-1",
+                    "norway-1",
+                    "poland-20",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "journal"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Kardiologiia",
+                "raw_type": "journal-article"
+              },
+              {
+                "id": "pmid:30081796",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/30081796",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306525036",
+                  "display_name": "PubMed",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I1299303238",
+                  "host_organization_name": "National Institutes of Health",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I1299303238"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Kardiologiia",
+                "raw_type": "Journal Article"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "hybrid",
+              "oa_url": "https://lib.ossn.ru/jour/article/download/243/244",
+              "any_repository_has_fulltext": false
+            }
+          },
+          {
+            "id": "https://openalex.org/W2409327391",
+            "doi": "https://doi.org/10.17323/1995-459x.2016.1.31.42",
+            "title": "Четырехзвенная спираль инноваций и «умная специализация»: производство знаний и национальная конкурентоспособность",
+            "publication_date": "2016-03-11",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W2409327391.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W2409327391.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.17323/1995-459x.2016.1.31.42",
+              "doi": "https://doi.org/10.17323/1995-459x.2016.1.31.42",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.17323/1995-459x.2016.1.31.42",
+              "pdf_url": "https://foresight-journal.hse.ru/data/2016/04/14/1129617631/3-Carayannis-31-42.pdf",
+              "source": {
+                "id": "https://openalex.org/S4210214681",
+                "display_name": "Foresight-Russia",
+                "issn_l": "1995-459X",
+                "issn": [
+                  "1995-459X",
+                  "2312-9972",
+                  "2500-2597"
+                ],
+                "is_oa": true,
+                "is_in_doaj": true,
+                "is_core": true,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "cwts-core",
+                  "doaj",
+                  "erih-plus",
+                  "norway-1",
+                  "poland-100",
+                  "russia-white-list-1"
+                ],
+                "host_organization": "https://openalex.org/P4310312710",
+                "host_organization_name": "National Research University – Higher School of Economics",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310312710"
+                ],
+                "host_organization_lineage_names": [
+                  "National Research University – Higher School of Economics"
+                ],
+                "type": "journal"
+              },
+              "license": "cc-by",
+              "license_id": "https://openalex.org/licenses/cc-by",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Foresight and STI Governance",
+              "raw_type": "journal-article"
+            },
+            "locations": [
+              {
+                "id": "doi:10.17323/1995-459x.2016.1.31.42",
+                "doi": "https://doi.org/10.17323/1995-459x.2016.1.31.42",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.17323/1995-459x.2016.1.31.42",
+                "pdf_url": "https://foresight-journal.hse.ru/data/2016/04/14/1129617631/3-Carayannis-31-42.pdf",
+                "source": {
+                  "id": "https://openalex.org/S4210214681",
+                  "display_name": "Foresight-Russia",
+                  "issn_l": "1995-459X",
+                  "issn": [
+                    "1995-459X",
+                    "2312-9972",
+                    "2500-2597"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": true,
+                  "is_core": true,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "cwts-core",
+                    "doaj",
+                    "erih-plus",
+                    "norway-1",
+                    "poland-100",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310312710",
+                  "host_organization_name": "National Research University – Higher School of Economics",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310312710"
+                  ],
+                  "host_organization_lineage_names": [
+                    "National Research University – Higher School of Economics"
+                  ],
+                  "type": "journal"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Foresight and STI Governance",
+                "raw_type": "journal-article"
+              },
+              {
+                "id": "pmh:oai:RePEc:hig:fsight:v:10:y:2016:i:1:p:31-42",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "https://foresight-journal.hse.ru/data/2016/04/14/1129617631/3-Carayannis-31-42.pdf",
+                "pdf_url": "https://foresight-journal.hse.ru/data/2016/04/14/1129617631/3-Carayannis-31-42.pdf",
+                "source": {
+                  "id": "https://openalex.org/S4306401271",
+                  "display_name": "RePEc: Research Papers in Economics",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I77793887",
+                  "host_organization_name": "Federal Reserve Bank of St. Louis",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I77793887"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "article"
+              },
+              {
+                "id": "pmh:oai:RePEc:scn:013126:16511742",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "http://cyberleninka.ru/article/n/quadruple-innovation-helix-and-smart-specialization-knowledge-production-and-national-competitiveness",
+                "pdf_url": "https://cyberleninka.ru/article/n/quadruple-innovation-helix-and-smart-specialization-knowledge-production-and-national-competitiveness/pdf",
+                "source": {
+                  "id": "https://openalex.org/S4306401271",
+                  "display_name": "RePEc: Research Papers in Economics",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I77793887",
+                  "host_organization_name": "Federal Reserve Bank of St. Louis",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I77793887"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "cc-by-nc-nd",
+                "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "article"
+              },
+              {
+                "id": "pmh:oai:doaj.org/article:fe7c3887c9f34b4aaca9a31eb96e4430",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "https://doaj.org/article/fe7c3887c9f34b4aaca9a31eb96e4430",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306401280",
+                  "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Foresight and STI Governance, Vol 10, Iss 1 (2016)",
+                "raw_type": "article"
+              },
+              {
+                "id": "pmh:oai:econstor.eu:10419/210532",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "http://hdl.handle.net/10419/210532",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306401696",
+                  "display_name": "Econstor (Econstor)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "",
+                "raw_type": "doc-type:article"
+              },
+              {
+                "id": "mag:2343393120",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://cyberleninka.ru/article/n/chetyrehzvennaya-spiral-innovatsiy-i-umnaya-spetsializatsiya-proizvodstvo-znaniy-i-natsionalnaya-konkurentosposobnost/pdf",
+                "pdf_url": "https://cyberleninka.ru/article/n/chetyrehzvennaya-spiral-innovatsiy-i-umnaya-spetsializatsiya-proizvodstvo-znaniy-i-natsionalnaya-konkurentosposobnost/pdf",
+                "source": {
+                  "id": "https://openalex.org/S4210214681",
+                  "display_name": "Foresight-Russia",
+                  "issn_l": "1995-459X",
+                  "issn": [
+                    "1995-459X",
+                    "2312-9972",
+                    "2500-2597"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": true,
+                  "is_core": true,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "cwts-core",
+                    "doaj",
+                    "erih-plus",
+                    "norway-1",
+                    "poland-100",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310312710",
+                  "host_organization_name": "National Research University – Higher School of Economics",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310312710"
+                  ],
+                  "host_organization_lineage_names": [
+                    "National Research University – Higher School of Economics"
+                  ],
+                  "type": "journal"
+                },
+                "license": "cc-by-nc-nd",
+                "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "Foresight-Russia",
+                "raw_type": null
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "diamond",
+              "oa_url": "https://foresight-journal.hse.ru/data/2016/04/14/1129617631/3-Carayannis-31-42.pdf",
+              "any_repository_has_fulltext": true
+            }
+          },
+          {
+            "id": "https://openalex.org/W3162611938",
+            "doi": "https://doi.org/10.18087/cardio.2021.4.n1628",
+            "title": "Chronic heart failure in the Russian Federation: what has changed over 20 years of follow-up? Results of the EPOCH-CHF study",
+            "publication_date": "2021-05-06",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W3162611938.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W3162611938.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.18087/cardio.2021.4.n1628",
+              "doi": "https://doi.org/10.18087/cardio.2021.4.n1628",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.18087/cardio.2021.4.n1628",
+              "pdf_url": "https://lib.ossn.ru/jour/article/download/1628/967",
+              "source": {
+                "id": "https://openalex.org/S147719026",
+                "display_name": "Kardiologiia",
+                "issn_l": "0022-9040",
+                "issn": [
+                  "0022-9040",
+                  "2412-5660"
+                ],
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "jufo-1",
+                  "norway-1",
+                  "poland-20",
+                  "russia-white-list-1"
+                ],
+                "host_organization": null,
+                "host_organization_name": null,
+                "host_organization_lineage": [],
+                "host_organization_lineage_names": [],
+                "type": "journal"
+              },
+              "license": "cc-by",
+              "license_id": "https://openalex.org/licenses/cc-by",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Kardiologiia",
+              "raw_type": "journal-article"
+            },
+            "locations": [
+              {
+                "id": "doi:10.18087/cardio.2021.4.n1628",
+                "doi": "https://doi.org/10.18087/cardio.2021.4.n1628",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.18087/cardio.2021.4.n1628",
+                "pdf_url": "https://lib.ossn.ru/jour/article/download/1628/967",
+                "source": {
+                  "id": "https://openalex.org/S147719026",
+                  "display_name": "Kardiologiia",
+                  "issn_l": "0022-9040",
+                  "issn": [
+                    "0022-9040",
+                    "2412-5660"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "jufo-1",
+                    "norway-1",
+                    "poland-20",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "journal"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Kardiologiia",
+                "raw_type": "journal-article"
+              },
+              {
+                "id": "pmid:33998403",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/33998403",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306525036",
+                  "display_name": "PubMed",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I1299303238",
+                  "host_organization_name": "National Institutes of Health",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I1299303238"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Kardiologiia",
+                "raw_type": "Journal Article"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "hybrid",
+              "oa_url": "https://lib.ossn.ru/jour/article/download/1628/967",
+              "any_repository_has_fulltext": false
+            }
+          },
+          {
+            "id": "https://openalex.org/W3000804585",
+            "doi": "https://doi.org/10.17513/spno.29500",
+            "title": "FRACTALS AND MULTIFRACTALS IN ELECTROCARDIOGRAMS AND ELECTROENCEPHALOGRAMS: INFORMATIVITY AND NEW OPPORTUNITIES",
+            "publication_date": "2019-01-01",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W3000804585.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W3000804585.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.17513/spno.29500",
+              "doi": "https://doi.org/10.17513/spno.29500",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.17513/spno.29500",
+              "pdf_url": "https://science-education.ru/pdf/2019/6/29500.pdf",
+              "source": {
+                "id": "https://openalex.org/S4306540253",
+                "display_name": "Современные проблемы науки и образования",
+                "issn_l": "1817-6321",
+                "issn": [
+                  "1817-6321",
+                  "2070-7428"
+                ],
+                "is_oa": true,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": null,
+                "host_organization_name": null,
+                "host_organization_lineage": [],
+                "host_organization_lineage_names": [],
+                "type": "journal"
+              },
+              "license": "cc-by",
+              "license_id": "https://openalex.org/licenses/cc-by",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Современные проблемы науки и образования (Modern Problems of Science and Education)",
+              "raw_type": "journal-article"
+            },
+            "locations": [
+              {
+                "id": "doi:10.17513/spno.29500",
+                "doi": "https://doi.org/10.17513/spno.29500",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.17513/spno.29500",
+                "pdf_url": "https://science-education.ru/pdf/2019/6/29500.pdf",
+                "source": {
+                  "id": "https://openalex.org/S4306540253",
+                  "display_name": "Современные проблемы науки и образования",
+                  "issn_l": "1817-6321",
+                  "issn": [
+                    "1817-6321",
+                    "2070-7428"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "journal"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Современные проблемы науки и образования (Modern Problems of Science and Education)",
+                "raw_type": "journal-article"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "diamond",
+              "oa_url": "https://science-education.ru/pdf/2019/6/29500.pdf",
+              "any_repository_has_fulltext": false
+            }
+          }
+        ]
+      },
+      "public-domain": {
+        "license": "public-domain",
+        "filter": "language:ru,has_content.grobid_xml:true,locations.license:public-domain",
+        "count": 663,
+        "examples": [
+          {
+            "id": "https://openalex.org/W7154479866",
+            "doi": "https://doi.org/10.22405/2226-8383-2026-27-1-19-50",
+            "title": "Основы теории непрерывного расстояния Громова – Хаусдорфа",
+            "publication_date": "2026-04-15",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "grobid_xml": true,
+              "pdf": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W7154479866.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W7154479866.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.22405/2226-8383-2026-27-1-19-50",
+              "doi": "https://doi.org/10.22405/2226-8383-2026-27-1-19-50",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.22405/2226-8383-2026-27-1-19-50",
+              "pdf_url": "https://www.chebsbornik.ru/jour/article/download/2182/1408",
+              "source": {
+                "id": "https://openalex.org/S4210232352",
+                "display_name": "Чебышевский сборник",
+                "issn_l": "2226-8383",
+                "issn": [
+                  "2226-8383",
+                  "2587-7119"
+                ],
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "poland-20",
+                  "russia-white-list-3"
+                ],
+                "host_organization": null,
+                "host_organization_name": null,
+                "host_organization_lineage": [],
+                "host_organization_lineage_names": [],
+                "type": "journal"
+              },
+              "license": "cc-by",
+              "license_id": "https://openalex.org/licenses/cc-by",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Чебышевский сборник",
+              "raw_type": "journal-article"
+            },
+            "locations": [
+              {
+                "id": "doi:10.22405/2226-8383-2026-27-1-19-50",
+                "doi": "https://doi.org/10.22405/2226-8383-2026-27-1-19-50",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.22405/2226-8383-2026-27-1-19-50",
+                "pdf_url": "https://www.chebsbornik.ru/jour/article/download/2182/1408",
+                "source": {
+                  "id": "https://openalex.org/S4210232352",
+                  "display_name": "Чебышевский сборник",
+                  "issn_l": "2226-8383",
+                  "issn": [
+                    "2226-8383",
+                    "2587-7119"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "poland-20",
+                    "russia-white-list-3"
+                  ],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "journal"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Чебышевский сборник",
+                "raw_type": "journal-article"
+              },
+              {
+                "id": "pmh:oai:oai.cheb.elpub.ru:article/2182",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://www.chebsbornik.ru/jour/article/view/2182",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306400302",
+                  "display_name": "Chebyshev collection (Tula State Pedagogical University)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I4210087484",
+                  "host_organization_name": "Tula State Pedagogical University named after L.N. Tolstoy",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I4210087484"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "10.22405/2226-8383-2026-27-1",
+                "raw_type": "info:eu-repo/semantics/article"
+              },
+              {
+                "id": "pmh:oai:arXiv.org:2512.02611",
+                "doi": "https://doi.org/10.48550/arxiv.2512.02611",
+                "is_oa": true,
+                "landing_page_url": "http://arxiv.org/abs/2512.02611",
+                "pdf_url": "https://arxiv.org/pdf/2512.02611",
+                "source": {
+                  "id": "https://openalex.org/S4306400194",
+                  "display_name": "arXiv",
+                  "issn_l": "2331-8422",
+                  "issn": [
+                    "2331-8422"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I4402554005",
+                  "host_organization_name": "arXiv",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I4402554005"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "public-domain",
+                "license_id": "https://openalex.org/licenses/public-domain",
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "text"
+              },
+              {
+                "id": "pmh:https://cyberleninka.ru/article/n/osnovy-teorii-nepreryvnogo-rasstoyaniya-gromova-hausdorfa",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://cyberleninka.ru/article/n/osnovy-teorii-nepreryvnogo-rasstoyaniya-gromova-hausdorfa",
+                "pdf_url": "https://cyberleninka.ru/article/n/osnovy-teorii-nepreryvnogo-rasstoyaniya-gromova-hausdorfa/pdf",
+                "source": {
+                  "id": "https://openalex.org/S4210232352",
+                  "display_name": "Чебышевский сборник",
+                  "issn_l": "2226-8383",
+                  "issn": [
+                    "2226-8383",
+                    "2587-7119"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "poland-20",
+                    "russia-white-list-3"
+                  ],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "journal"
+                },
+                "license": "cc-by",
+                "license_id": "https://openalex.org/licenses/cc-by",
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "text"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "hybrid",
+              "oa_url": "https://www.chebsbornik.ru/jour/article/download/2182/1408",
+              "any_repository_has_fulltext": true
+            }
+          },
+          {
+            "id": "https://openalex.org/W2799789980",
+            "doi": "https://doi.org/10.1109/jphot.2018.2858845",
+            "title": "Polygonal Vortex Beams",
+            "publication_date": "2018-07-24",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "grobid_xml": true,
+              "pdf": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W2799789980.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W2799789980.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.1109/jphot.2018.2858845",
+              "doi": "https://doi.org/10.1109/jphot.2018.2858845",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.1109/jphot.2018.2858845",
+              "pdf_url": "https://ieeexplore.ieee.org/ielx7/4563994/8392551/08418785.pdf",
+              "source": {
+                "id": "https://openalex.org/S72499069",
+                "display_name": "IEEE photonics journal",
+                "issn_l": "1943-0647",
+                "issn": [
+                  "1943-0647",
+                  "1943-0655"
+                ],
+                "is_oa": true,
+                "is_in_doaj": true,
+                "is_core": true,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "cwts-core",
+                  "doaj",
+                  "dongbi-b",
+                  "jufo-1",
+                  "ki-jl-1",
+                  "norway-1",
+                  "oarl",
+                  "poland-100",
+                  "russia-white-list-1"
+                ],
+                "host_organization": "https://openalex.org/P4310319808",
+                "host_organization_name": "Institute of Electrical and Electronics Engineers",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310319808"
+                ],
+                "host_organization_lineage_names": [
+                  "Institute of Electrical and Electronics Engineers"
+                ],
+                "type": "journal"
+              },
+              "license": "other-oa",
+              "license_id": "https://openalex.org/licenses/other-oa",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "IEEE Photonics Journal",
+              "raw_type": "journal-article"
+            },
+            "locations": [
+              {
+                "id": "doi:10.1109/jphot.2018.2858845",
+                "doi": "https://doi.org/10.1109/jphot.2018.2858845",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.1109/jphot.2018.2858845",
+                "pdf_url": "https://ieeexplore.ieee.org/ielx7/4563994/8392551/08418785.pdf",
+                "source": {
+                  "id": "https://openalex.org/S72499069",
+                  "display_name": "IEEE photonics journal",
+                  "issn_l": "1943-0647",
+                  "issn": [
+                    "1943-0647",
+                    "1943-0655"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": true,
+                  "is_core": true,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "cwts-core",
+                    "doaj",
+                    "dongbi-b",
+                    "jufo-1",
+                    "ki-jl-1",
+                    "norway-1",
+                    "oarl",
+                    "poland-100",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310319808",
+                  "host_organization_name": "Institute of Electrical and Electronics Engineers",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310319808"
+                  ],
+                  "host_organization_lineage_names": [
+                    "Institute of Electrical and Electronics Engineers"
+                  ],
+                  "type": "journal"
+                },
+                "license": "other-oa",
+                "license_id": "https://openalex.org/licenses/other-oa",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "IEEE Photonics Journal",
+                "raw_type": "journal-article"
+              },
+              {
+                "id": "pmh:oai:eprints.soton.ac.uk:442529",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "https://eprints.soton.ac.uk/442529/",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306401019",
+                  "display_name": "ePrints Soton (University of Southampton)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I43439940",
+                  "host_organization_name": "University of Southampton",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I43439940"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "acceptedVersion",
+                "is_accepted": true,
+                "is_published": false,
+                "raw_source_name": "",
+                "raw_type": "Article"
+              },
+              {
+                "id": "pmh:oai:arXiv.org:1805.01697",
+                "doi": "https://doi.org/10.48550/arxiv.1805.01697",
+                "is_oa": true,
+                "landing_page_url": "http://arxiv.org/abs/1805.01697",
+                "pdf_url": "https://arxiv.org/pdf/1805.01697",
+                "source": {
+                  "id": "https://openalex.org/S4306400194",
+                  "display_name": "arXiv",
+                  "issn_l": "2331-8422",
+                  "issn": [
+                    "2331-8422"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I4402554005",
+                  "host_organization_name": "arXiv",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I4402554005"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "text"
+              },
+              {
+                "id": "pmh:oai:doaj.org/article:ec956dd52c544d859d1f5393fad222ca",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "https://doaj.org/article/ec956dd52c544d859d1f5393fad222ca",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306401280",
+                  "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "IEEE Photonics Journal, Vol 10, Iss 4, Pp 1-16 (2018)",
+                "raw_type": "article"
+              },
+              {
+                "id": "pmh:oai:figshare.com:article/24673476",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://figshare.com/articles/preprint/Polygonal_vortex_beams_in_quasi-frequency-degenerate_states/24673476",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4377196282",
+                  "display_name": "Figshare",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I4210132348",
+                  "host_organization_name": "Figshare (United Kingdom)",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I4210132348"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "public-domain",
+                "license_id": "https://openalex.org/licenses/public-domain",
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "Text"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "gold",
+              "oa_url": "https://ieeexplore.ieee.org/ielx7/4563994/8392551/08418785.pdf",
+              "any_repository_has_fulltext": true
+            }
+          },
+          {
+            "id": "https://openalex.org/W2504923971",
+            "doi": "https://doi.org/10.5962/bhl.title.11382",
+            "title": "Materialy dlia poznaiia onezhskago ozera i obonezhskago kraia preimushestvenno v zoologicheskom otnoshenii. K. Kessler. Prilozhenie k trudam pervago s\"iezda russkikh estestvoispytatelei.",
+            "publication_date": "1868-01-01",
+            "language": "ru",
+            "type": "book",
+            "has_content": {
+              "grobid_xml": true,
+              "pdf": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W2504923971.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W2504923971.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.5962/bhl.title.11382",
+              "doi": "https://doi.org/10.5962/bhl.title.11382",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.5962/bhl.title.11382",
+              "pdf_url": "https://www.biodiversitylibrary.org/itempdf/43279",
+              "source": {
+                "id": "https://openalex.org/S4306402618",
+                "display_name": "Biodiversity Heritage Library (Smithsonian Institution)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I103187081",
+                "host_organization_name": "Smithsonian Institution",
+                "host_organization_lineage": [
+                  "https://openalex.org/I103187081"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": null,
+              "license_id": null,
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": null,
+              "raw_type": "monograph"
+            },
+            "locations": [
+              {
+                "id": "doi:10.5962/bhl.title.11382",
+                "doi": "https://doi.org/10.5962/bhl.title.11382",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.5962/bhl.title.11382",
+                "pdf_url": "https://www.biodiversitylibrary.org/itempdf/43279",
+                "source": {
+                  "id": "https://openalex.org/S4306402618",
+                  "display_name": "Biodiversity Heritage Library (Smithsonian Institution)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I103187081",
+                  "host_organization_name": "Smithsonian Institution",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I103187081"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": null,
+                "raw_type": "monograph"
+              },
+              {
+                "id": "pmh:oai:biodiversitylibrary.org:item/43279",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "https://www.biodiversitylibrary.org/item/43279",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306402618",
+                  "display_name": "Biodiversity Heritage Library (Smithsonian Institution)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I103187081",
+                  "host_organization_name": "Smithsonian Institution",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I103187081"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "",
+                "raw_type": "Book"
+              },
+              {
+                "id": "pmh:oai:quod.lib.umich.edu:MIU01-011569453",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "http://hdl.handle.net/2027/hvd.32044072200413",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S7407064297",
+                  "display_name": "University of Michigan Library Repository",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "public-domain",
+                "license_id": "https://openalex.org/licenses/public-domain",
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "",
+                "raw_type": "text"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "green",
+              "oa_url": "https://www.biodiversitylibrary.org/itempdf/43279",
+              "any_repository_has_fulltext": true
+            }
+          },
+          {
+            "id": "https://openalex.org/W2394986813",
+            "doi": "https://doi.org/10.1056/nejm185711050571404",
+            "title": "Physiology of the Large Intestine",
+            "publication_date": "1857-11-05",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "grobid_xml": true,
+              "pdf": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W2394986813.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W2394986813.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "pmh:oai:archive.org:crossref-pre-1909-scholarly-works/10.1056/nejm185711050571404",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "https://archive.org/download/crossref-pre-1909-scholarly-works/10.1056%252Fnejm185607100542303.zip/10.1056%252Fnejm185711050571404.pdf",
+              "pdf_url": "https://archive.org/download/crossref-pre-1909-scholarly-works/10.1056%252Fnejm185607100542303.zip/10.1056%252Fnejm185711050571404.pdf",
+              "source": {
+                "id": "https://openalex.org/S4377196541",
+                "display_name": "Internet Archive (Internet Archive)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I4210124753",
+                "host_organization_name": "Internet Archive",
+                "host_organization_lineage": [
+                  "https://openalex.org/I4210124753"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "public-domain",
+              "license_id": "https://openalex.org/licenses/public-domain",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": null,
+              "raw_type": "info:eu-repo/semantics/publishedVersion"
+            },
+            "locations": [
+              {
+                "id": "doi:10.1056/nejm185711050571404",
+                "doi": "https://doi.org/10.1056/nejm185711050571404",
+                "is_oa": false,
+                "landing_page_url": "https://doi.org/10.1056/nejm185711050571404",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S62468778",
+                  "display_name": "New England Journal of Medicine",
+                  "issn_l": "0028-4793",
+                  "issn": [
+                    "0028-4793",
+                    "0096-6762",
+                    "1533-4406",
+                    "2163-2928",
+                    "2163-2952",
+                    "2331-4710"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": true,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "anvur-class-a",
+                    "anvur-scientific",
+                    "cwts-core",
+                    "dongbi-a",
+                    "doyens",
+                    "jufo-3",
+                    "ki-jl-3",
+                    "medline",
+                    "norway-2",
+                    "poland-200",
+                    "russia-white-list-1",
+                    "vabb-shw",
+                    "xinrui-top"
+                  ],
+                  "host_organization": "https://openalex.org/P4310320239",
+                  "host_organization_name": "Massachusetts Medical Society",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310320239"
+                  ],
+                  "host_organization_lineage_names": [
+                    "Massachusetts Medical Society"
+                  ],
+                  "type": "journal"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "The Boston Medical and Surgical Journal",
+                "raw_type": "journal-article"
+              },
+              {
+                "id": "pmh:oai:archive.org:crossref-pre-1909-scholarly-works/10.1056/nejm185711050571404",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://archive.org/download/crossref-pre-1909-scholarly-works/10.1056%252Fnejm185607100542303.zip/10.1056%252Fnejm185711050571404.pdf",
+                "pdf_url": "https://archive.org/download/crossref-pre-1909-scholarly-works/10.1056%252Fnejm185607100542303.zip/10.1056%252Fnejm185711050571404.pdf",
+                "source": {
+                  "id": "https://openalex.org/S4377196541",
+                  "display_name": "Internet Archive (Internet Archive)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I4210124753",
+                  "host_organization_name": "Internet Archive",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I4210124753"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "public-domain",
+                "license_id": "https://openalex.org/licenses/public-domain",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": null,
+                "raw_type": "info:eu-repo/semantics/publishedVersion"
+              },
+              {
+                "id": "pmid:13499524",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/13499524",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306525036",
+                  "display_name": "PubMed",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I1299303238",
+                  "host_organization_name": "National Institutes of Health",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I1299303238"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Biulleten' eksperimental'noi biologii i meditsiny",
+                "raw_type": "Journal Article"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "green",
+              "oa_url": "https://archive.org/download/crossref-pre-1909-scholarly-works/10.1056%252Fnejm185607100542303.zip/10.1056%252Fnejm185711050571404.pdf",
+              "any_repository_has_fulltext": true
+            }
+          },
+          {
+            "id": "https://openalex.org/W2794304098",
+            "doi": "https://doi.org/10.6028/nist.sp.800-77",
+            "title": "Guide to IPsec VPNs",
+            "publication_date": "2005-01-01",
+            "language": "ru",
+            "type": "report",
+            "has_content": {
+              "grobid_xml": true,
+              "pdf": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W2794304098.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W2794304098.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.6028/nist.sp.800-77",
+              "doi": "https://doi.org/10.6028/nist.sp.800-77",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.6028/nist.sp.800-77",
+              "pdf_url": "https://doi.org/10.6028/nist.sp.800-77",
+              "source": null,
+              "license": "public-domain",
+              "license_id": "https://openalex.org/licenses/public-domain",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "National Institute of Standards and Technology",
+              "raw_type": "report"
+            },
+            "locations": [
+              {
+                "id": "doi:10.6028/nist.sp.800-77",
+                "doi": "https://doi.org/10.6028/nist.sp.800-77",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.6028/nist.sp.800-77",
+                "pdf_url": "https://doi.org/10.6028/nist.sp.800-77",
+                "source": null,
+                "license": "public-domain",
+                "license_id": "https://openalex.org/licenses/public-domain",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "National Institute of Standards and Technology",
+                "raw_type": "report"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "gold",
+              "oa_url": "https://doi.org/10.6028/nist.sp.800-77",
+              "any_repository_has_fulltext": false
+            }
+          }
+        ]
+      },
+      "cc-by-sa": {
+        "license": "cc-by-sa",
+        "filter": "language:ru,has_content.grobid_xml:true,locations.license:cc-by-sa",
+        "count": 6656,
+        "examples": [
+          {
+            "id": "https://openalex.org/W2954450949",
+            "doi": "https://doi.org/10.17323/2072-8166.2019.2.79.102",
+            "title": "Понятие искусственного интеллекта и юридическая ответственность за его работу",
+            "publication_date": "2019-03-08",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W2954450949.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W2954450949.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.17323/2072-8166.2019.2.79.102",
+              "doi": "https://doi.org/10.17323/2072-8166.2019.2.79.102",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.17323/2072-8166.2019.2.79.102",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S2764923984",
+                "display_name": "Law Journal of the Higher School of Economics",
+                "issn_l": "2072-8166",
+                "issn": [
+                  "2072-8166",
+                  "2541-9234"
+                ],
+                "is_oa": true,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "poland-20",
+                  "russia-white-list-1",
+                  "vabb-shw"
+                ],
+                "host_organization": "https://openalex.org/P4310312710",
+                "host_organization_name": "National Research University – Higher School of Economics",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310312710"
+                ],
+                "host_organization_lineage_names": [
+                  "National Research University – Higher School of Economics"
+                ],
+                "type": "journal"
+              },
+              "license": "cc-by-sa",
+              "license_id": "https://openalex.org/licenses/cc-by-sa",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Law. Journal of the Higher School of Economics",
+              "raw_type": "journal-article"
+            },
+            "locations": [
+              {
+                "id": "doi:10.17323/2072-8166.2019.2.79.102",
+                "doi": "https://doi.org/10.17323/2072-8166.2019.2.79.102",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.17323/2072-8166.2019.2.79.102",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S2764923984",
+                  "display_name": "Law Journal of the Higher School of Economics",
+                  "issn_l": "2072-8166",
+                  "issn": [
+                    "2072-8166",
+                    "2541-9234"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "poland-20",
+                    "russia-white-list-1",
+                    "vabb-shw"
+                  ],
+                  "host_organization": "https://openalex.org/P4310312710",
+                  "host_organization_name": "National Research University – Higher School of Economics",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310312710"
+                  ],
+                  "host_organization_lineage_names": [
+                    "National Research University – Higher School of Economics"
+                  ],
+                  "type": "journal"
+                },
+                "license": "cc-by-sa",
+                "license_id": "https://openalex.org/licenses/cc-by-sa",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Law. Journal of the Higher School of Economics",
+                "raw_type": "journal-article"
+              },
+              {
+                "id": "mag:2964434919",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://cyberleninka.ru/article/n/ponyatie-iskusstvennogo-intellekta-i-yuridicheskaya-otvetstvennost-za-ego-rabotu",
+                "pdf_url": "https://cyberleninka.ru/article/n/ponyatie-iskusstvennogo-intellekta-i-yuridicheskaya-otvetstvennost-za-ego-rabotu/pdf",
+                "source": {
+                  "id": "https://openalex.org/S4306539988",
+                  "display_name": "Право. Журнал Высшей школы экономики",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "journal"
+                },
+                "license": "cc-by-nc-nd",
+                "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "Право. Журнал Высшей школы экономики",
+                "raw_type": null
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "diamond",
+              "oa_url": "https://doi.org/10.17323/2072-8166.2019.2.79.102",
+              "any_repository_has_fulltext": true
+            }
+          },
+          {
+            "id": "https://openalex.org/W4411804620",
+            "doi": "https://doi.org/10.17323/demreview.v12i2.27495",
+            "title": "Российская рождаемость в XXI веке и перспективы ее повышения",
+            "publication_date": "2025-06-30",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W4411804620.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W4411804620.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.17323/demreview.v12i2.27495",
+              "doi": "https://doi.org/10.17323/demreview.v12i2.27495",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.17323/demreview.v12i2.27495",
+              "pdf_url": "https://demreview.hse.ru/article/download/27495/22589",
+              "source": {
+                "id": "https://openalex.org/S4210207099",
+                "display_name": "Демографическое обозрение",
+                "issn_l": "2409-2274",
+                "issn": [
+                  "2409-2274"
+                ],
+                "is_oa": true,
+                "is_in_doaj": true,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "doaj",
+                  "erih-plus",
+                  "jufo-1",
+                  "russia-white-list-1"
+                ],
+                "host_organization": "https://openalex.org/P4310312710",
+                "host_organization_name": "National Research University – Higher School of Economics",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310312710"
+                ],
+                "host_organization_lineage_names": [
+                  "National Research University – Higher School of Economics"
+                ],
+                "type": "journal"
+              },
+              "license": "cc-by-sa",
+              "license_id": "https://openalex.org/licenses/cc-by-sa",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Демографическое обозрение",
+              "raw_type": "journal-article"
+            },
+            "locations": [
+              {
+                "id": "doi:10.17323/demreview.v12i2.27495",
+                "doi": "https://doi.org/10.17323/demreview.v12i2.27495",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.17323/demreview.v12i2.27495",
+                "pdf_url": "https://demreview.hse.ru/article/download/27495/22589",
+                "source": {
+                  "id": "https://openalex.org/S4210207099",
+                  "display_name": "Демографическое обозрение",
+                  "issn_l": "2409-2274",
+                  "issn": [
+                    "2409-2274"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": true,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "doaj",
+                    "erih-plus",
+                    "jufo-1",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310312710",
+                  "host_organization_name": "National Research University – Higher School of Economics",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310312710"
+                  ],
+                  "host_organization_lineage_names": [
+                    "National Research University – Higher School of Economics"
+                  ],
+                  "type": "journal"
+                },
+                "license": "cc-by-sa",
+                "license_id": "https://openalex.org/licenses/cc-by-sa",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Демографическое обозрение",
+                "raw_type": "journal-article"
+              },
+              {
+                "id": "pmh:https://cyberleninka.ru/article/n/rossiyskaya-rozhdaemost-v-xxi-veke-i-perspektivy-ee-povysheniya",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://cyberleninka.ru/article/n/rossiyskaya-rozhdaemost-v-xxi-veke-i-perspektivy-ee-povysheniya",
+                "pdf_url": "https://cyberleninka.ru/article/n/rossiyskaya-rozhdaemost-v-xxi-veke-i-perspektivy-ee-povysheniya/pdf",
+                "source": {
+                  "id": "https://openalex.org/S4210207099",
+                  "display_name": "Демографическое обозрение",
+                  "issn_l": "2409-2274",
+                  "issn": [
+                    "2409-2274"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": true,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "doaj",
+                    "erih-plus",
+                    "jufo-1",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310312710",
+                  "host_organization_name": "National Research University – Higher School of Economics",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310312710"
+                  ],
+                  "host_organization_lineage_names": [
+                    "National Research University – Higher School of Economics"
+                  ],
+                  "type": "journal"
+                },
+                "license": "cc-by-nc-nd",
+                "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "text"
+              },
+              {
+                "id": "pmh:https://cyberleninka.ru/article/n/russian-fertility-in-the-21st-century-and-prospects-for-its-increase",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://cyberleninka.ru/article/n/russian-fertility-in-the-21st-century-and-prospects-for-its-increase",
+                "pdf_url": "https://cyberleninka.ru/article/n/russian-fertility-in-the-21st-century-and-prospects-for-its-increase/pdf",
+                "source": {
+                  "id": "https://openalex.org/S4210207099",
+                  "display_name": "Демографическое обозрение",
+                  "issn_l": "2409-2274",
+                  "issn": [
+                    "2409-2274"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": true,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "doaj",
+                    "erih-plus",
+                    "jufo-1",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310312710",
+                  "host_organization_name": "National Research University – Higher School of Economics",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310312710"
+                  ],
+                  "host_organization_lineage_names": [
+                    "National Research University – Higher School of Economics"
+                  ],
+                  "type": "journal"
+                },
+                "license": "cc-by-nc-nd",
+                "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "text"
+              },
+              {
+                "id": "pmh:oai:doaj.org/article:a2c0598b5e4e4f1ea29e03b30b6e4fe7",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "https://doaj.org/article/a2c0598b5e4e4f1ea29e03b30b6e4fe7",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306401280",
+                  "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Демографическое обозрение, Vol 12, Iss 2 (2025)",
+                "raw_type": "article"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "diamond",
+              "oa_url": "https://demreview.hse.ru/article/download/27495/22589",
+              "any_repository_has_fulltext": true
+            }
+          },
+          {
+            "id": "https://openalex.org/W7237664796",
+            "doi": "https://doi.org/10.5281/zenodo.24442143",
+            "title": "Основные ментальные механизмы: структура коммуникативно-познавательного каркаса личности",
+            "publication_date": "2026-10-31",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W7237664796.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W7237664796.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.5281/zenodo.24442143",
+              "doi": "https://doi.org/10.5281/zenodo.24442143",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.5281/zenodo.24442143",
+              "pdf_url": "https://zenodo.org/records/24442144/files/Release_1_Article_5.pdf",
+              "source": {
+                "id": "https://openalex.org/S4306400562",
+                "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": true,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I67311998",
+                "host_organization_name": "European Organization for Nuclear Research",
+                "host_organization_lineage": [
+                  "https://openalex.org/I67311998"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "cc-by-sa",
+              "license_id": "https://openalex.org/licenses/cc-by-sa",
+              "version": null,
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": null,
+              "raw_type": "JournalArticle"
+            },
+            "locations": [
+              {
+                "id": "doi:10.5281/zenodo.24442143",
+                "doi": "https://doi.org/10.5281/zenodo.24442143",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.5281/zenodo.24442143",
+                "pdf_url": "https://zenodo.org/records/24442144/files/Release_1_Article_5.pdf",
+                "source": {
+                  "id": "https://openalex.org/S4306400562",
+                  "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I67311998",
+                  "host_organization_name": "European Organization for Nuclear Research",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I67311998"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "cc-by-sa",
+                "license_id": "https://openalex.org/licenses/cc-by-sa",
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "JournalArticle"
+              },
+              {
+                "id": "doi:10.5281/zenodo.24442144",
+                "doi": "https://doi.org/10.5281/zenodo.24442144",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.5281/zenodo.24442144",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306400562",
+                  "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I67311998",
+                  "host_organization_name": "European Organization for Nuclear Research",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I67311998"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "cc-by-sa",
+                "license_id": "https://openalex.org/licenses/cc-by-sa",
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "JournalArticle"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "green",
+              "oa_url": "https://zenodo.org/records/24442144/files/Release_1_Article_5.pdf",
+              "any_repository_has_fulltext": true
+            }
+          },
+          {
+            "id": "https://openalex.org/W7237924944",
+            "doi": "https://doi.org/10.5281/zenodo.24442908",
+            "title": "Диагностика и развитие ментальных механизмов: от теории к педагогической практике",
+            "publication_date": "2026-10-31",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W7237924944.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W7237924944.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.5281/zenodo.24442908",
+              "doi": "https://doi.org/10.5281/zenodo.24442908",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.5281/zenodo.24442908",
+              "pdf_url": "https://zenodo.org/records/24442909/files/Release_1_Article_6_.pdf",
+              "source": {
+                "id": "https://openalex.org/S4306400562",
+                "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": true,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I67311998",
+                "host_organization_name": "European Organization for Nuclear Research",
+                "host_organization_lineage": [
+                  "https://openalex.org/I67311998"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "cc-by-sa",
+              "license_id": "https://openalex.org/licenses/cc-by-sa",
+              "version": null,
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": null,
+              "raw_type": "JournalArticle"
+            },
+            "locations": [
+              {
+                "id": "doi:10.5281/zenodo.24442908",
+                "doi": "https://doi.org/10.5281/zenodo.24442908",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.5281/zenodo.24442908",
+                "pdf_url": "https://zenodo.org/records/24442909/files/Release_1_Article_6_.pdf",
+                "source": {
+                  "id": "https://openalex.org/S4306400562",
+                  "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I67311998",
+                  "host_organization_name": "European Organization for Nuclear Research",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I67311998"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "cc-by-sa",
+                "license_id": "https://openalex.org/licenses/cc-by-sa",
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "JournalArticle"
+              },
+              {
+                "id": "doi:10.5281/zenodo.24442909",
+                "doi": "https://doi.org/10.5281/zenodo.24442909",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.5281/zenodo.24442909",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306400562",
+                  "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I67311998",
+                  "host_organization_name": "European Organization for Nuclear Research",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I67311998"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "cc-by-sa",
+                "license_id": "https://openalex.org/licenses/cc-by-sa",
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "JournalArticle"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "green",
+              "oa_url": "https://zenodo.org/records/24442909/files/Release_1_Article_6_.pdf",
+              "any_repository_has_fulltext": true
+            }
+          },
+          {
+            "id": "https://openalex.org/W7238256761",
+            "doi": "https://doi.org/10.5281/zenodo.24441307",
+            "title": "Экономическая и эволюционная невыгодность старых моделей педагогики",
+            "publication_date": "2026-10-31",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W7238256761.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W7238256761.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.5281/zenodo.24441307",
+              "doi": "https://doi.org/10.5281/zenodo.24441307",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.5281/zenodo.24441307",
+              "pdf_url": "https://zenodo.org/records/24441309/files/Release_1_Article_4_.pdf",
+              "source": {
+                "id": "https://openalex.org/S4306400562",
+                "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": true,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I67311998",
+                "host_organization_name": "European Organization for Nuclear Research",
+                "host_organization_lineage": [
+                  "https://openalex.org/I67311998"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "cc-by-sa",
+              "license_id": "https://openalex.org/licenses/cc-by-sa",
+              "version": null,
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": null,
+              "raw_type": "JournalArticle"
+            },
+            "locations": [
+              {
+                "id": "doi:10.5281/zenodo.24441307",
+                "doi": "https://doi.org/10.5281/zenodo.24441307",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.5281/zenodo.24441307",
+                "pdf_url": "https://zenodo.org/records/24441309/files/Release_1_Article_4_.pdf",
+                "source": {
+                  "id": "https://openalex.org/S4306400562",
+                  "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I67311998",
+                  "host_organization_name": "European Organization for Nuclear Research",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I67311998"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "cc-by-sa",
+                "license_id": "https://openalex.org/licenses/cc-by-sa",
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "JournalArticle"
+              },
+              {
+                "id": "doi:10.5281/zenodo.24441309",
+                "doi": "https://doi.org/10.5281/zenodo.24441309",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.5281/zenodo.24441309",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4306400562",
+                  "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I67311998",
+                  "host_organization_name": "European Organization for Nuclear Research",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I67311998"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "cc-by-sa",
+                "license_id": "https://openalex.org/licenses/cc-by-sa",
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": "JournalArticle"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "green",
+              "oa_url": "https://zenodo.org/records/24441309/files/Release_1_Article_4_.pdf",
+              "any_repository_has_fulltext": true
+            }
+          }
+        ]
+      },
+      "other-oa": {
+        "license": "other-oa",
+        "filter": "language:ru,has_content.grobid_xml:true,locations.license:other-oa",
+        "count": 27082,
+        "examples": [
+          {
+            "id": "https://openalex.org/W2967475363",
+            "doi": "https://doi.org/10.17323/1726-3247-2017-4-120-156",
+            "title": "Человеческий капитал: становление концепции и основные трактовки",
+            "publication_date": "2017-10-05",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W2967475363.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W2967475363.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.17323/1726-3247-2017-4-120-156",
+              "doi": "https://doi.org/10.17323/1726-3247-2017-4-120-156",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.17323/1726-3247-2017-4-120-156",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4210182383",
+                "display_name": "Journal of Economic Sociology",
+                "issn_l": "1726-3247",
+                "issn": [
+                  "1726-3247"
+                ],
+                "is_oa": true,
+                "is_in_doaj": false,
+                "is_core": true,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "cwts-core",
+                  "jufo-1",
+                  "norway-1",
+                  "poland-40",
+                  "russia-white-list-1"
+                ],
+                "host_organization": "https://openalex.org/P4310312710",
+                "host_organization_name": "National Research University – Higher School of Economics",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310312710"
+                ],
+                "host_organization_lineage_names": [
+                  "National Research University – Higher School of Economics"
+                ],
+                "type": "journal"
+              },
+              "license": "other-oa",
+              "license_id": "https://openalex.org/licenses/other-oa",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Journal of Economic Sociology",
+              "raw_type": "journal-article"
+            },
+            "locations": [
+              {
+                "id": "doi:10.17323/1726-3247-2017-4-120-156",
+                "doi": "https://doi.org/10.17323/1726-3247-2017-4-120-156",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.17323/1726-3247-2017-4-120-156",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4210182383",
+                  "display_name": "Journal of Economic Sociology",
+                  "issn_l": "1726-3247",
+                  "issn": [
+                    "1726-3247"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": true,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "cwts-core",
+                    "jufo-1",
+                    "norway-1",
+                    "poland-40",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310312710",
+                  "host_organization_name": "National Research University – Higher School of Economics",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310312710"
+                  ],
+                  "host_organization_lineage_names": [
+                    "National Research University – Higher School of Economics"
+                  ],
+                  "type": "journal"
+                },
+                "license": "other-oa",
+                "license_id": "https://openalex.org/licenses/other-oa",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Journal of Economic Sociology",
+                "raw_type": "journal-article"
+              },
+              {
+                "id": "mag:2761963731",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://cyberleninka.ru/article/n/chelovecheskiy-kapital-stanovlenie-kontseptsii-i-osnovnye-traktovki/pdf",
+                "pdf_url": "https://cyberleninka.ru/article/n/chelovecheskiy-kapital-stanovlenie-kontseptsii-i-osnovnye-traktovki/pdf",
+                "source": {
+                  "id": "https://openalex.org/S4210182383",
+                  "display_name": "Journal of Economic Sociology",
+                  "issn_l": "1726-3247",
+                  "issn": [
+                    "1726-3247"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": true,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "cwts-core",
+                    "jufo-1",
+                    "norway-1",
+                    "poland-40",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310312710",
+                  "host_organization_name": "National Research University – Higher School of Economics",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310312710"
+                  ],
+                  "host_organization_lineage_names": [
+                    "National Research University – Higher School of Economics"
+                  ],
+                  "type": "journal"
+                },
+                "license": "cc-by-nc-nd",
+                "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "Journal of Economic Sociology",
+                "raw_type": null
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "diamond",
+              "oa_url": "https://doi.org/10.17323/1726-3247-2017-4-120-156",
+              "any_repository_has_fulltext": true
+            }
+          },
+          {
+            "id": "https://openalex.org/W3167643855",
+            "doi": "https://doi.org/10.17323/1726-3247-2021-3-71-103",
+            "title": "Алгоритмическое управление в экономике платформ",
+            "publication_date": "2021-06-01",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W3167643855.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W3167643855.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.17323/1726-3247-2021-3-71-103",
+              "doi": "https://doi.org/10.17323/1726-3247-2021-3-71-103",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.17323/1726-3247-2021-3-71-103",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4210182383",
+                "display_name": "Journal of Economic Sociology",
+                "issn_l": "1726-3247",
+                "issn": [
+                  "1726-3247"
+                ],
+                "is_oa": true,
+                "is_in_doaj": false,
+                "is_core": true,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "cwts-core",
+                  "jufo-1",
+                  "norway-1",
+                  "poland-40",
+                  "russia-white-list-1"
+                ],
+                "host_organization": "https://openalex.org/P4310312710",
+                "host_organization_name": "National Research University – Higher School of Economics",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310312710"
+                ],
+                "host_organization_lineage_names": [
+                  "National Research University – Higher School of Economics"
+                ],
+                "type": "journal"
+              },
+              "license": "other-oa",
+              "license_id": "https://openalex.org/licenses/other-oa",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Journal of Economic Sociology",
+              "raw_type": "journal-article"
+            },
+            "locations": [
+              {
+                "id": "doi:10.17323/1726-3247-2021-3-71-103",
+                "doi": "https://doi.org/10.17323/1726-3247-2021-3-71-103",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.17323/1726-3247-2021-3-71-103",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4210182383",
+                  "display_name": "Journal of Economic Sociology",
+                  "issn_l": "1726-3247",
+                  "issn": [
+                    "1726-3247"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": true,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "cwts-core",
+                    "jufo-1",
+                    "norway-1",
+                    "poland-40",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310312710",
+                  "host_organization_name": "National Research University – Higher School of Economics",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310312710"
+                  ],
+                  "host_organization_lineage_names": [
+                    "National Research University – Higher School of Economics"
+                  ],
+                  "type": "journal"
+                },
+                "license": "other-oa",
+                "license_id": "https://openalex.org/licenses/other-oa",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Journal of Economic Sociology",
+                "raw_type": "journal-article"
+              },
+              {
+                "id": "mag:3171696806",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "https://jle.hse.ru/index.php/ecsoc/article/view/12527",
+                "pdf_url": null,
+                "source": null,
+                "license": null,
+                "license_id": null,
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "Journal of Economic Sociology",
+                "raw_type": null
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "diamond",
+              "oa_url": "https://doi.org/10.17323/1726-3247-2021-3-71-103",
+              "any_repository_has_fulltext": false
+            }
+          },
+          {
+            "id": "https://openalex.org/W1557919030",
+            "doi": "https://doi.org/10.6100/ir657803",
+            "title": "Skin layer mechanics",
+            "publication_date": "2010-01-01",
+            "language": "ru",
+            "type": "other",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W1557919030.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W1557919030.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "pmh:oai:pure.tue.nl:openaire/68fd0390-64d9-4dce-b84d-b7ca787594c4",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "https://research.tue.nl/en/publications/68fd0390-64d9-4dce-b84d-b7ca787594c4",
+              "pdf_url": "https://pure.tue.nl/ws/files/3023627/657803.pdf",
+              "source": {
+                "id": "https://openalex.org/S4406922641",
+                "display_name": "TU/e Research Portal",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": null,
+                "host_organization_name": null,
+                "host_organization_lineage": [],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "other-oa",
+              "license_id": "https://openalex.org/licenses/other-oa",
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": "Geerligs, M 2010, 'Skin layer mechanics', Doctor of Philosophy, Biomedical Engineering, Eindhoven. https://doi.org/10.6100/IR657803",
+              "raw_type": "info:eu-repo/semantics/other"
+            },
+            "locations": [
+              {
+                "id": "pmh:oai:pure.tue.nl:openaire/68fd0390-64d9-4dce-b84d-b7ca787594c4",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://research.tue.nl/en/publications/68fd0390-64d9-4dce-b84d-b7ca787594c4",
+                "pdf_url": "https://pure.tue.nl/ws/files/3023627/657803.pdf",
+                "source": {
+                  "id": "https://openalex.org/S4406922641",
+                  "display_name": "TU/e Research Portal",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "other-oa",
+                "license_id": "https://openalex.org/licenses/other-oa",
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "Geerligs, M 2010, 'Skin layer mechanics', Doctor of Philosophy, Biomedical Engineering, Eindhoven. https://doi.org/10.6100/IR657803",
+                "raw_type": "info:eu-repo/semantics/other"
+              },
+              {
+                "id": "pmh:657803",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "http://library.tue.nl/csp/dare/LinkToRepository.csp?recordnumber=657803",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4406922641",
+                  "display_name": "TU/e Research Portal",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "",
+                "raw_type": "Doctoral thesis"
+              },
+              {
+                "id": "pmh:oai:library.tue.nl:657803",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "http://repository.tue.nl/657803",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4406922641",
+                  "display_name": "TU/e Research Portal",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": null,
+                  "host_organization_name": null,
+                  "host_organization_lineage": [],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "",
+                "raw_type": "Doctoral thesis"
+              },
+              {
+                "id": "doi:10.6100/ir657803",
+                "doi": "https://doi.org/10.6100/ir657803",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.6100/ir657803",
+                "pdf_url": "https://research.tue.nl/files/3023627/657803.pdf",
+                "source": {
+                  "id": "https://openalex.org/S7407051101",
+                  "display_name": "TU/e Repository",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I83019370",
+                  "host_organization_name": "Eindhoven University of Technology",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I83019370"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": null,
+                "license_id": null,
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": null
+              },
+              {
+                "id": "mag:1557919030",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "https://pure.tue.nl/ws/files/3023627/657803.pdf",
+                "pdf_url": null,
+                "source": null,
+                "license": null,
+                "license_id": null,
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": null,
+                "raw_type": null
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "green",
+              "oa_url": "https://pure.tue.nl/ws/files/3023627/657803.pdf",
+              "any_repository_has_fulltext": true
+            }
+          },
+          {
+            "id": "https://openalex.org/W2902655412",
+            "doi": "https://doi.org/10.17323/1726-3247-2018-5-66-89",
+            "title": "Эффективно поддерживаемое неравенство. Выбор образовательной траектории после 11-го класса школы в России",
+            "publication_date": "2018-11-30",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W2902655412.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W2902655412.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "doi:10.17323/1726-3247-2018-5-66-89",
+              "doi": "https://doi.org/10.17323/1726-3247-2018-5-66-89",
+              "is_oa": true,
+              "landing_page_url": "https://doi.org/10.17323/1726-3247-2018-5-66-89",
+              "pdf_url": null,
+              "source": {
+                "id": "https://openalex.org/S4210182383",
+                "display_name": "Journal of Economic Sociology",
+                "issn_l": "1726-3247",
+                "issn": [
+                  "1726-3247"
+                ],
+                "is_oa": true,
+                "is_in_doaj": false,
+                "is_core": true,
+                "is_suspected_hijacked": false,
+                "listed_in": [
+                  "cwts-core",
+                  "jufo-1",
+                  "norway-1",
+                  "poland-40",
+                  "russia-white-list-1"
+                ],
+                "host_organization": "https://openalex.org/P4310312710",
+                "host_organization_name": "National Research University – Higher School of Economics",
+                "host_organization_lineage": [
+                  "https://openalex.org/P4310312710"
+                ],
+                "host_organization_lineage_names": [
+                  "National Research University – Higher School of Economics"
+                ],
+                "type": "journal"
+              },
+              "license": "other-oa",
+              "license_id": "https://openalex.org/licenses/other-oa",
+              "version": "publishedVersion",
+              "is_accepted": true,
+              "is_published": true,
+              "raw_source_name": "Journal of Economic Sociology",
+              "raw_type": "journal-article"
+            },
+            "locations": [
+              {
+                "id": "doi:10.17323/1726-3247-2018-5-66-89",
+                "doi": "https://doi.org/10.17323/1726-3247-2018-5-66-89",
+                "is_oa": true,
+                "landing_page_url": "https://doi.org/10.17323/1726-3247-2018-5-66-89",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S4210182383",
+                  "display_name": "Journal of Economic Sociology",
+                  "issn_l": "1726-3247",
+                  "issn": [
+                    "1726-3247"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": true,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "cwts-core",
+                    "jufo-1",
+                    "norway-1",
+                    "poland-40",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310312710",
+                  "host_organization_name": "National Research University – Higher School of Economics",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310312710"
+                  ],
+                  "host_organization_lineage_names": [
+                    "National Research University – Higher School of Economics"
+                  ],
+                  "type": "journal"
+                },
+                "license": "other-oa",
+                "license_id": "https://openalex.org/licenses/other-oa",
+                "version": "publishedVersion",
+                "is_accepted": true,
+                "is_published": true,
+                "raw_source_name": "Journal of Economic Sociology",
+                "raw_type": "journal-article"
+              },
+              {
+                "id": "pmh:https://cyberleninka.ru/article/n/effektivno-podderzhivaemoe-neravenstvo",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://cyberleninka.ru/article/n/effektivno-podderzhivaemoe-neravenstvo",
+                "pdf_url": "https://cyberleninka.ru/article/n/effektivno-podderzhivaemoe-neravenstvo/pdf",
+                "source": {
+                  "id": "https://openalex.org/S4210182383",
+                  "display_name": "Journal of Economic Sociology",
+                  "issn_l": "1726-3247",
+                  "issn": [
+                    "1726-3247"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": true,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "cwts-core",
+                    "jufo-1",
+                    "norway-1",
+                    "poland-40",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310312710",
+                  "host_organization_name": "National Research University – Higher School of Economics",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310312710"
+                  ],
+                  "host_organization_lineage_names": [
+                    "National Research University – Higher School of Economics"
+                  ],
+                  "type": "journal"
+                },
+                "license": "cc-by-nc-nd",
+                "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "",
+                "raw_type": "text"
+              },
+              {
+                "id": "mag:2951682230",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://cyberleninka.ru/article/n/effektivno-podderzhivaemoe-neravenstvo/pdf",
+                "pdf_url": "https://cyberleninka.ru/article/n/effektivno-podderzhivaemoe-neravenstvo/pdf",
+                "source": {
+                  "id": "https://openalex.org/S4210182383",
+                  "display_name": "Journal of Economic Sociology",
+                  "issn_l": "1726-3247",
+                  "issn": [
+                    "1726-3247"
+                  ],
+                  "is_oa": true,
+                  "is_in_doaj": false,
+                  "is_core": true,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "cwts-core",
+                    "jufo-1",
+                    "norway-1",
+                    "poland-40",
+                    "russia-white-list-1"
+                  ],
+                  "host_organization": "https://openalex.org/P4310312710",
+                  "host_organization_name": "National Research University – Higher School of Economics",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310312710"
+                  ],
+                  "host_organization_lineage_names": [
+                    "National Research University – Higher School of Economics"
+                  ],
+                  "type": "journal"
+                },
+                "license": "cc-by-nc-nd",
+                "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "Journal of Economic Sociology",
+                "raw_type": null
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "diamond",
+              "oa_url": "https://doi.org/10.17323/1726-3247-2018-5-66-89",
+              "any_repository_has_fulltext": true
+            }
+          },
+          {
+            "id": "https://openalex.org/W3123783891",
+            "doi": null,
+            "title": "The ICO Gold Rush: It’s a Scam, It’s a Bubble, It’s a Super Challenge for Regulators",
+            "publication_date": "2017-01-01",
+            "language": "ru",
+            "type": "article",
+            "has_content": {
+              "pdf": true,
+              "grobid_xml": true
+            },
+            "content_urls": {
+              "pdf": "https://content.openalex.org/works/W3123783891.pdf",
+              "grobid_xml": "https://content.openalex.org/works/W3123783891.grobid-xml"
+            },
+            "best_oa_location": {
+              "id": "pmh:oai:orbilu.uni.lu:10993/42282",
+              "doi": null,
+              "is_oa": true,
+              "landing_page_url": "https://orbilu.uni.lu/handle/10993/42282",
+              "pdf_url": "https://orbilu.uni.lu/bitstream/10993/42282/1/3_ICO_60.2.pdf",
+              "source": {
+                "id": "https://openalex.org/S4306401815",
+                "display_name": "Open Repository and Bibliography (University of Luxembourg)",
+                "issn_l": null,
+                "issn": null,
+                "is_oa": false,
+                "is_in_doaj": false,
+                "is_core": false,
+                "is_suspected_hijacked": false,
+                "listed_in": [],
+                "host_organization": "https://openalex.org/I186903577",
+                "host_organization_name": "University of Luxembourg",
+                "host_organization_lineage": [
+                  "https://openalex.org/I186903577"
+                ],
+                "host_organization_lineage_names": [],
+                "type": "repository"
+              },
+              "license": "other-oa",
+              "license_id": "https://openalex.org/licenses/other-oa",
+              "version": "submittedVersion",
+              "is_accepted": false,
+              "is_published": false,
+              "raw_source_name": "Harvard International Law Journal, 60 (2), 267-315 (2019)",
+              "raw_type": "http://purl.org/coar/resource_type/c_6501"
+            },
+            "locations": [
+              {
+                "id": "mag:3123783891",
+                "doi": null,
+                "is_oa": false,
+                "landing_page_url": "http://hub.hku.hk/bitstream/10722/249805/1/content1.pdf",
+                "pdf_url": null,
+                "source": {
+                  "id": "https://openalex.org/S124355644",
+                  "display_name": "Harvard international law journal",
+                  "issn_l": "0017-8063",
+                  "issn": [
+                    "0017-8063",
+                    "2153-2494"
+                  ],
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [
+                    "abdc-a",
+                    "anvur-class-a",
+                    "anvur-scientific",
+                    "jufo-3",
+                    "norway-2",
+                    "poland-200",
+                    "russia-white-list-4",
+                    "vabb-shw"
+                  ],
+                  "host_organization": "https://openalex.org/P4310320295",
+                  "host_organization_name": "Harvard Law School",
+                  "host_organization_lineage": [
+                    "https://openalex.org/P4310320295",
+                    "https://openalex.org/P4310316284"
+                  ],
+                  "host_organization_lineage_names": [
+                    "Harvard Law School",
+                    "Harvard University"
+                  ],
+                  "type": "journal"
+                },
+                "license": null,
+                "license_id": null,
+                "version": null,
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "Harvard international law journal",
+                "raw_type": null
+              },
+              {
+                "id": "pmh:oai:orbilu.uni.lu:10993/42282",
+                "doi": null,
+                "is_oa": true,
+                "landing_page_url": "https://orbilu.uni.lu/handle/10993/42282",
+                "pdf_url": "https://orbilu.uni.lu/bitstream/10993/42282/1/3_ICO_60.2.pdf",
+                "source": {
+                  "id": "https://openalex.org/S4306401815",
+                  "display_name": "Open Repository and Bibliography (University of Luxembourg)",
+                  "issn_l": null,
+                  "issn": null,
+                  "is_oa": false,
+                  "is_in_doaj": false,
+                  "is_core": false,
+                  "is_suspected_hijacked": false,
+                  "listed_in": [],
+                  "host_organization": "https://openalex.org/I186903577",
+                  "host_organization_name": "University of Luxembourg",
+                  "host_organization_lineage": [
+                    "https://openalex.org/I186903577"
+                  ],
+                  "host_organization_lineage_names": [],
+                  "type": "repository"
+                },
+                "license": "other-oa",
+                "license_id": "https://openalex.org/licenses/other-oa",
+                "version": "submittedVersion",
+                "is_accepted": false,
+                "is_published": false,
+                "raw_source_name": "Harvard International Law Journal, 60 (2), 267-315 (2019)",
+                "raw_type": "http://purl.org/coar/resource_type/c_6501"
+              }
+            ],
+            "open_access": {
+              "is_oa": true,
+              "oa_status": "green",
+              "oa_url": "https://orbilu.uni.lu/bitstream/10993/42282/1/3_ICO_60.2.pdf",
+              "any_repository_has_fulltext": true
+            }
+          }
+        ]
+      }
+    },
+    "errors": {},
+    "fulltext_downloaded": false,
+    "license_note": "OpenAlex license applies to a specific location/copy. A metadata match does not by itself prove that the downloaded TEI corresponds to that licensed copy."
+  },
+  "training_approved": false,
+  "text_content_read": false,
+  "tokenizer_used": false,
+  "next_step": "review metadata distributions before choosing any source cohort"
+}
